@@ -87,7 +87,7 @@ def ask_question(query: str, custom_vectorstore=None) -> Tuple[str, Dict[str, Li
     """
 
     response = client.chat.completions.create(
-        model="llama-3.1-8b-instant",
+        model="openai/gpt-oss-20b",
         messages=[
             {
                 "role": "user",
@@ -160,7 +160,7 @@ def generate_interview_questions(subject: str, num_questions: int) -> Tuple[str,
     """
 
     response = client.chat.completions.create(
-        model="llama-3.1-8b-instant",
+        model="openai/gpt-oss-20b",
         messages=[
             {
                 "role": "user",
@@ -216,7 +216,7 @@ def generate_custom_interview_questions(custom_vectorstore, num_questions: int) 
     """
 
     response = client.chat.completions.create(
-        model="llama-3.1-8b-instant",
+        model="openai/gpt-oss-20b",
         messages=[
             {
                 "role": "user",
